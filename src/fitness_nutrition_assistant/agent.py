@@ -4,11 +4,6 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from toyaikit.chat.runners import OpenAIChatCompletionsRunner
 from toyaikit.llm import OpenAIChatCompletionsClient
-from toyaikit.tools import Tools
-
-from fitness_nutrition_assistant.exercises import ExerciseSearch
-from fitness_nutrition_assistant.foods import FoodSearch
-from fitness_nutrition_assistant.prompts import INSTRUCTIONS
 
 
 def create_llm_client():
@@ -28,14 +23,10 @@ def create_llm_client():
     )
 
 
-def create_agent(chat_interface=None):
-    tools = Tools()
-    tools.add_tool(ExerciseSearch().search_exercises)
-    tools.add_tool(FoodSearch().search_foods)
-
+def create_agent(tools, instructions, chat_interface=None):
     return OpenAIChatCompletionsRunner(
         tools=tools,
-        developer_prompt=INSTRUCTIONS,
+        developer_prompt=instructions,
         chat_interface=chat_interface,
         llm_client=create_llm_client(),
     )
