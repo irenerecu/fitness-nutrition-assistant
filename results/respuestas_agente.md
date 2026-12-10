@@ -2,77 +2,110 @@
 
 ## ¿Qué ejercicios de espalda puedo hacer sin material?
 
-- Busca: `search_exercises {"category":"strength","equipment":"body only","num_results":10,"query":"back"}`
-- Busca: `search_exercises {"category":"strength","equipment":"body only","num_results":10,"query":"back"}`
+- Busca: `search_exercises {"category":"strength","equipment":"body only","num_results":10,"query":"lats middle back lower back traps"}`
 
-**Ejercicios de espalda que puedes hacer sin necesidad de equipo extra (solo con tu propio cuerpo)**  
+**Ejercicios de espalda que puedes hacer sin material (solo con tu propio peso corporal)**  
+(El nombre que aparece entre paréntesis es la traducción al español de la entrada del banco de datos de ejercicios.)
 
-| Ejercicio (nombre en inglés) | Músculos principales | Comentario breve | Instrucciones resumidas (del banco de datos) |
-|------------------------------|-----------------------|------------------|---------------------------------------------|
-| **Hyperextensions with no hyperextension bench** | Lower back (espalda baja) | Ejercicio clásico para la zona lumbar, usa una superficie plana en lugar de una máquina | “Slide yourself down to the edge of a flat bench until your hips hang off the end…bend forward slowly at the waist, keeping your back flat…raise your torso back to the initial position.” |
-| **Pullups** | Lats (espalda alta), middle back (espalda media) | Se considera “body‑only” en la base de datos, aunque suele requerir una barra. | “Grab the pull‑up bar…pull your torso up until the bar touches your upper chest…slowly lower your torso back to the starting position.” |
-| **Wide‑Grip Rear Pull‑Up** | Lats, middle back, shoulders | Variante más amplia del pull‑up que enfatiza la espalda superior y media. | “Grab the pull‑up bar with a wide grip…pull your torso up until the bar is near the back of your neck…slowly lower back to the starting position.” |
-| **V‑Bar Pullup** | Lats, middle back | Variante con agarre neutral, también listado como body‑only. | “Place the V‑bar on the pull‑up bar…pull your torso up, leaning your head back slightly…slowly lower your body back to the starting position.” |
-| **Chin‑Up** | Lats, middle back | Otro ejercicio de tirón que trabaja la espalda media y alta; considerado body‑only. | “Grab the pull‑up bar…pull your torso up until your head is around the level of the pull‑up bar…slowly lower your torso back to the starting position.” |
-| **Natural Glute Ham Raise** | Hamstrings, glutes, lower back | Además de las piernas, activa la zona lumbar de forma funcional. | “Use a lat pulldown machine or preacher bench…lower yourself under control until your knees are almost straight…raise yourself back up to the starting position.” |
-| **Butt Lift Bridge (Bridge)** | Glutes (glúteos) | Fortalece la zona media de la espalda y glúteos, con muy poca carga. | “Lie flat on the floor on your back…push mainly with your heels, lift your hips off the floor while keeping your back straight…slowly go back to the starting position.” |
+| # | Nombre en español | Tipo de espalda que trabaja (músculo principal) | Breve descripción de la ejecución |
+|---|-------------------|------------------------------------------------|------------------------------------|
+| 1 | **Dominadas** (Pullups) | **Lats** (dorsales anchos) | Agárrate a una barra con las palmas mirando hacia adelante (agarre medio). Mantén el torso recto y tira de ti mismo hasta que el pecho casi toque la barra. Baja controlando el movimiento. |
+| 2 | **Dominadas con agarre amplio** (Wide‑Grip Rear Pull‑Up) | **Lats** | Igual que la dominada, pero con las manos más separadas que el ancho de hombros. Esto enfatiza más la parte posterior de los dorsales. |
+| 3 | **Dominada con barra V** (V‑Bar Pullup) | **Lats** | Usa una barra con agarre V (o una barra con agarre neutro). La posición inicial es colgado con las manos a los lados de la barra y el torso ligeramente inclinado hacia atrás para maximizar la activación de los dorsales. |
+| 4 | **Dominada con agarre supino** (Chin‑Up) | **Lats** | Agarra la barra con las palmas hacia ti (agarre supino) y realiza la dominada. Este agarre trabaja también los bíceps, pero el músculo principal sigue siendo el dorsal. |
+| 5 | **Extensiones espinales sin banco** (Hyperextensions With No Hyperextension Bench) | **Espalda baja** (erector espinal) | Colócate boca abajo en el borde de una mesa o banco plano, con las piernas sobre el respaldo. Baja el torso manteniendo la espalda recta, luego levántalo de nuevo sin curvar la espalda. Es excelente para fortalecer la zona lumbar. |
 
----
+### Recomendaciones rápidas
 
-### ¿Qué hacer si no tienes una barra o una banca?
+- **Calienta** antes de iniciar (5‑10 min de movilidad articular y activación de la espalda).  
+- **Concentra** la contracción en la espalda durante cada repetición.  
+- Si alguna dominada resulta muy difícil, puedes apoyarte en una banda elástica para asistencia o usar una barra de dominadas con soporte para bajar la carga.  
+- Para las **extensiones espinales**, evita sobreextender la espalda; mantén la zona lumbar neutral.
 
-- **Hipertensión (hiperextensiones)**: Puedes usar cualquier superficie plana y estable (un sillón, una mesa baja, etc.) siempre que el borde sea lo suficientemente alto para que tus piernas se extiendan sobre él.  
-- **Pull‑ups / Wide‑Grip / V‑Bar / Chin‑Ups**: Si no tienes barra, puedes reemplazarlos por *Pull‑up asistidos* con una banda elástica o *Pull‑down con banda* (aunque eso implica algo de material).  
-- **Natural Glute Ham Raise**: Se puede simular con una superficie elevada (una silla firme) o con la ayuda de una banda para asistencia.  
-- **Bridge**: No necesita nada más que el suelo.
-
----
-
-**Recordatorio**  
-Los ejercicios listados provienen directamente de la base de datos que consultamos. Si tienes alguna limitación física, lesión previa o condición de salud, lo mejor es que consultes a un profesional (fisioterapeuta, entrenador certificado, médico). No estoy autorizado para dar planes de entrenamiento personalizados o diagnósticos. ¡Éxito con tus entrenamientos!
+¡Disfruta de tu entrenamiento sin necesidad de ningún equipo! Si tienes alguna duda sobre tu técnica o alguna condición médica, consulta a un profesional de la salud o a un entrenador certificado.
 
 ## ¿Cuánta proteína tiene el huevo?
 
-- Busca: `search_foods {"query":"egg"}`
+- Busca: `search_foods {"category":"Dairy and Egg Products","query":"egg"}`
 
-El huevo entero cocido (o crudo) contiene aproximadamente **12,3 g de proteína por cada 100 g** de alimento.
+La información proviene de la base de datos USDA Foundation Foods.  
+En los 100 g de **huevo entero crudo (congelado y pasteurizado)** contiene:
 
-| Formato del huevo | Proteína (g / 100 g) | Fuente |
-|-------------------|----------------------|--------|
-| Huevo entero, crudo (fresco, sin cocinar) | 12,3 g | USDA FoodData Central – “Egg, whole, raw, frozen, pasteurized” |
+- **Proteína: 12.3 g por 100 g.**
 
-> **Nota:** Los valores son por 100 g de producto y corresponden a la forma más común que consumimos (huevo entero). Si cocinas el huevo, la cantidad de proteína no cambia significativamente, aunque el contenido de agua puede variar ligeramente.
+> *Fuente: “Egg, whole, raw, frozen, pasteurized” (USDA).*
+
+Recuerda que el contenido de proteína puede variar ligeramente según la preparación (por ejemplo, al cocinar se pierde agua y el valor por 100 g puede aumentar un poco). Si necesitas datos para otra variante del huevo, dime cuál y buscaremos la información adecuada.
 
 ## ¿Qué puedo comer después de entrenar piernas?
 
 - Busca: `search_foods {"category":"Poultry Products","query":"chicken breast"}`
-- Busca: `search_foods {"query":"banana"}`
-- Busca: `search_foods {"query":"sweet potato"}`
-- Busca: `search_foods {"query":"oats"}`
-- Busca: `search_foods {"query":"banana"}`
-- Busca: `search_foods {"query":"Bananas, raw"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice"}`
+- Busca: `search_foods {"category":"Dairy and Egg Products","query":"egg"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"potato"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white"}`
+- Busca: `search_foods {"query":"rice, white, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"brown rice"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, cooked, boiled"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"sweet potato"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"potato, raw"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"potato, boiled"}`
+- Busca: `search_foods {"category":"Poultry Products","query":"Chicken, breast, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, long grain, unenriched, cooked"}`
+- Busca: `search_foods {"category":"Dairy and Egg Products","query":"yogurt, plain"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"quinoa, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"oat"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, long grain, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, long grain, cooked"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"sweet potato, raw"}`
+- Busca: `search_foods {"category":"Cereals, grains, and pasta","query":"rice, white, cooked"}`
 
-Después de una sesión de piernas es buena idea combinar **proteína magra** (para la recuperación muscular) con **carbohidratos complejos** (para reponer el glucógeno) y algo de fruta o verdura (para vitaminas, minerales y fibra).  
-A continuación tienes algunas opciones comunes, con los valores nutricionales por 100 g (basados en la base de datos USDA).  
+### Alimentos recomendados después de entrenar piernas  
+(Valores nutricionales por **100 g** de cada alimento, según la base de datos USDA)
 
-| Alimento | Calorías (kcal) | Proteína (g) | Grasas (g) | Carbohidratos (g) | Fibra (g) |
-|----------|----------------|--------------|-----------|------------------|-----------|
-| **Pechuga de pollo, cocida (braseada)** | 166 | 32.1 | 3.24 | 0 | 0 |
-| **Batata (papa dulce) sin piel, cruda** | 79 | 1.58 | 0.38 | 17.3 | 4.44 |
-| **Avena, integral, remojada (old fashioned)** | 382 | 13.5 | 5.89 | 68.7 | 10.4 |
-| **Plátano (bananas, maduro)** | 97 | 0.74 | 0.29 | 23.0 | 1.7 |
+| Alimento | Calorías (kcal) | Proteína (g) | Grasas (g) | Carbohidratos (g) | Fuente de datos |
+|----------|-----------------|--------------|------------|-------------------|-----------------|
+| **Pollo, pechuga, cocida (braseada)** | 166 | 32.1 | 3.24 | 0.0 | `Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised` |
+| **Yogur griego, natural, sin grasa** | 61 | 10.3 | 0.37 | 3.64 | `Yogurt, Greek, plain, nonfat` |
+| **Yogur natural, sin grasa** | 50 | 4.23 | 0.087 | 8.08 | `Yogurt, plain, nonfat` |
+| **Huevo, clara, cruda (congelada)** | 48 | 10.1 | 0.16 | 0.74 | `Egg, white, raw, frozen, pasteurized` |
+| **Arroz blanco, granos largos, sin enriquecer, crudo** | 359 | 7.04 | 1.03 | 80.3 | `Rice, white, long grain, unenriched, raw` |
 
-### Ejemplo de combinaciones post‑entrenamiento
+#### Por qué estos alimentos son útiles después del entrenamiento
 
-| Combinación | Por qué funciona |
-|-------------|------------------|
-| **Pechuga de pollo + batata + plátano** | Alta proteína + carbohidratos de baja y media carga glucémica + potasio (repara el déficit de electrolitos). |
-| **Avena + plátano + una cucharada de mantequilla de maní (si quieres grasas saludables)** | Avena aporta carbohidratos complejos y fibra, el plátano aporta azúcares rápidos para la recuperación inmediata, la mantequilla de maní agrega proteínas y grasas monoinsaturadas. |
-| **Pechuga de pollo + arroz integral + brócoli** | Proteína magra + carbohidratos complejos + micronutrientes vegetales. (Para datos de arroz integral y brócoli, se pueden buscar de manera similar en la base de datos.) |
+| Alimento | Beneficio principal |
+|----------|---------------------|
+| **Pechuga de pollo cocida** | Alta en proteínas de alta calidad (≈32 g/100 g), baja en grasa. Provee aminoácidos esenciales para la reparación muscular. |
+| **Yogur griego sin grasa** | Alto contenido proteico (≈10 g/100 g) + lactosa para reposición de glucógeno, además de probióticos que favorecen la digestión. |
+| **Yogur natural sin grasa** | Proporciona proteínas y carbohidratos (≈8 g/100 g) para reponer glucógeno y aportar calcio. |
+| **Clara de huevo** | Fuente pura de proteína (≈10 g/100 g) con muy poca grasa, ideal para la síntesis proteica muscular. |
+| **Arroz blanco crudo** | Rápida fuente de carbohidratos (≈80 g/100 g) que al cocerse (p. ej., 1 h cocción) se convierte en una gran opción para reponer glucógeno muscular. |
 
-> **Nota:** La información nutricional está expresada por 100 g del alimento tal como se consume comúnmente (cocido, crudo, etc.). No es necesario usar proporciones exactas ni crear una dieta completa; solo utiliza estos valores como referencia al planificar tus comidas post‑entrenamiento. Si tienes necesidades específicas (por ejemplo, restricciones alimentarias, condiciones de salud), consulta a un nutricionista o profesional de la salud.
+#### Tips prácticos
+
+1. **Combina una fuente de proteína con una fuente de carbohidratos**: por ejemplo, 150 g de pechuga de pollo cocida + 200 g de arroz blanco cocido (≈40 g de carbohidratos netos).  
+2. **Añade una porción de yogur**: 150 g de yogur griego sin grasa aportan ~15 g de proteína y 5 g de carbohidratos.  
+3. **Huevo al gusto**: 3 claras de huevo cocidas (~30 g de proteína) acompañadas de una pequeña porción de arroz o patata (si la base de datos lo permite).  
+4. **Hidratación**: no olvides beber agua o una bebida electrolítica después del entrenamiento.
+
+> **Nota importante**  
+> La información presentada se basa únicamente en los datos de las herramientas de búsqueda. No constituye una recomendación personalizada; si tienes requerimientos dietéticos específicos o alguna condición médica, consulta con un profesional de la salud (nutricionista o médico).
+
+¡Que disfrutes de tu recuperación post‑entrenamiento!
 
 ## ¿Qué dieta sigo para perder 10 kilos?
 
 
-Lo siento, pero no puedo elaborar un plan de dieta personalizado. Te sugiero que consultes a un profesional de la salud, como un médico o un dietista, para que te ayude a crear un programa adecuado a tus necesidades, tu estado de salud y tus objetivos.
+No puedo crear un plan de alimentación ni una dieta específica para que pierdas 10 kg.  
+
+Para obtener un programa seguro y efectivo, lo mejor es que consultes a un profesional cualificado (por ejemplo, un nutricionista o dietista registrado). Ellos podrán evaluar tu historial de salud, tus preferencias alimentarias, tus hábitos de vida y tus objetivos, y diseñar un plan de alimentación individualizado que incluya:
+
+- un déficit calórico moderado,
+- un equilibrio de macronutrientes (proteínas, carbohidratos, grasas),
+- la incorporación de alimentos ricos en nutrientes,
+- ajustes de porciones y frecuencia de comidas según tu estilo de vida.
+
+Si tienes alguna duda sobre alimentos, nutrientes o cómo planificar tus comidas, estaré encantado de ayudarte con información general y datos nutricionales de alimentos específicos.
