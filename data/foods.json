@@ -4089,7 +4089,7 @@
     "protein_g": 18.4,
     "fat_g": 5.94,
     "saturated_fat_g": null,
-    "carbs_g": -0.475,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 91.0
@@ -4102,7 +4102,7 @@
     "protein_g": 17.1,
     "fat_g": 13.4,
     "saturated_fat_g": null,
-    "carbs_g": -0.173,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 63.6
@@ -4115,7 +4115,7 @@
     "protein_g": 18.4,
     "fat_g": 10.6,
     "saturated_fat_g": null,
-    "carbs_g": -0.459,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 84.1
@@ -4128,7 +4128,7 @@
     "protein_g": 21.4,
     "fat_g": 4.78,
     "saturated_fat_g": null,
-    "carbs_g": -0.428,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 48.1
@@ -4141,7 +4141,7 @@
     "protein_g": 17.5,
     "fat_g": 18.6,
     "saturated_fat_g": null,
-    "carbs_g": -0.251,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 53.4
@@ -4154,7 +4154,7 @@
     "protein_g": 19.9,
     "fat_g": 8.88,
     "saturated_fat_g": null,
-    "carbs_g": -0.15,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 55.7
@@ -4206,7 +4206,7 @@
     "protein_g": 22.8,
     "fat_g": 5.48,
     "saturated_fat_g": null,
-    "carbs_g": -0.562,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 39.3
@@ -4219,7 +4219,7 @@
     "protein_g": 15.2,
     "fat_g": 35.8,
     "saturated_fat_g": null,
-    "carbs_g": -0.705,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 49.7
@@ -4453,7 +4453,7 @@
     "protein_g": 19.1,
     "fat_g": 0.592,
     "saturated_fat_g": 0.13,
-    "carbs_g": -0.06,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 108
@@ -4674,7 +4674,7 @@
     "protein_g": 24.7,
     "fat_g": 0.388,
     "saturated_fat_g": 0.115,
-    "carbs_g": -0.104,
+    "carbs_g": 0,
     "fiber_g": null,
     "sugars_g": null,
     "sodium_mg": 94.4

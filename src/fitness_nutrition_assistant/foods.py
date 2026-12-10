@@ -25,7 +25,6 @@ class FoodSearch:
         self,
         query: str,
         category: str | None = None,
-        num_results: int = 5,
     ) -> list[dict]:
         """
         Search the food composition database (USDA Foundation Foods).
@@ -45,5 +44,5 @@ class FoodSearch:
             query,
             filter_dict=filters,
             boost_dict={"name": 3.0, "category": 1.0},
-            num_results=num_results,
+            num_results=5,
         )
